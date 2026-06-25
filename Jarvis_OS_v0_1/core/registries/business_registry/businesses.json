@@ -1,0 +1,15 @@
+{
+  "version": "0.1",
+  "businesses": [
+    {
+      "id": "ai_digital_products",
+      "status": "active_discovery",
+      "goal": "Create and sell beginner-friendly AI digital products."
+    },
+    {
+      "id": "cute_clean",
+      "status": "future_supported_business",
+      "goal": "Use Jarvis OS later for brand, content, partnerships and sales workflows."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "0.1",
+  "tools": [
+    {
+      "name": "Google Sheets",
+      "use": "database"
+    },
+    {
+      "name": "Google Drive",
+      "use": "file storage"
+    },
+    {
+      "name": "GitHub",
+      "use": "source of truth"
+    },
+    {
+      "name": "OpenAI",
+      "use": "reasoning engine"
+    },
+    {
+      "name": "n8n",
+      "use": "workflow automation"
+    },
+    {
+      "name": "Buffer",
+      "use": "content scheduling"
+    },
+    {
+      "name": "Gumroad",
+      "use": "digital product sales"
+    }
+  ]
+}

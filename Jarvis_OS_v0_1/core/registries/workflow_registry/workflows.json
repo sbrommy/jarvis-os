@@ -1,0 +1,15 @@
+{
+  "version": "0.1",
+  "workflows": [
+    {
+      "id": "daily_opportunity_discovery",
+      "status": "planned",
+      "steps": [
+        "trend_research",
+        "idea_generation",
+        "validation",
+        "script_generation"
+      ]
+    }
+  ]
+}

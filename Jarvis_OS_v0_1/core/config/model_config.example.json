@@ -1,0 +1,12 @@
+{
+  "default_model_provider": "openai",
+  "fallback_model_provider": "none",
+  "approval_required_for": [
+    "publishing",
+    "spending_money",
+    "sending_email",
+    "customer_contact"
+  ],
+  "max_daily_api_budget_eur": 2,
+  "mode": "low_cost_startup"
+}

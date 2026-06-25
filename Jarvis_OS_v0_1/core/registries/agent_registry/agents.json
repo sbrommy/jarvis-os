@@ -1,0 +1,41 @@
+{
+  "version": "0.1",
+  "agents": [
+    {
+      "id": "trend_agent",
+      "category": "business",
+      "status": "planned",
+      "purpose": "Find monetizable trends."
+    },
+    {
+      "id": "market_agent",
+      "category": "business",
+      "status": "planned",
+      "purpose": "Analyze market demand and positioning."
+    },
+    {
+      "id": "competitor_agent",
+      "category": "business",
+      "status": "planned",
+      "purpose": "Analyze competitors and gaps."
+    },
+    {
+      "id": "product_agent",
+      "category": "business",
+      "status": "planned",
+      "purpose": "Create digital product specs and assets."
+    },
+    {
+      "id": "content_agent",
+      "category": "content",
+      "status": "planned",
+      "purpose": "Create scripts, hooks, captions and content plans."
+    },
+    {
+      "id": "analytics_agent",
+      "category": "business",
+      "status": "planned",
+      "purpose": "Review results and recommend next actions."
+    }
+  ]
+}
