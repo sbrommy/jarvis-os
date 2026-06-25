@@ -1,33 +1,42 @@
-# Jarvis OS v0.1
+# Jarvis OS
 
-Jarvis OS is a modular AI operating system for building, testing, launching, and managing digital businesses.
+Jarvis OS è un sistema operativo AI modulare progettato per creare, validare, lanciare e gestire business digitali.
 
-It is designed to support:
-- AI-powered business creation
-- Digital product creation
-- Affiliate marketing
-- Content automation
-- Experiment tracking
-- Analytics-driven iteration
-- Future personal assistant capabilities
+## Vision
 
-## Core principle
+Costruire una piattaforma in cui agenti AI collaborano per:
 
-Every component must increase the long-term value of the platform, not just produce one isolated piece of content.
+- trovare opportunità di mercato;
+- validare idee;
+- creare prodotti digitali;
+- generare contenuti;
+- gestire funnel e vendite;
+- analizzare risultati;
+- imparare dagli esperimenti.
 
-## Main layers
+## Architettura
 
-1. Brain Layer
-2. Memory Layer
-3. Registry Layer
-4. Agent Layer
-5. Skill Layer
-6. Tool Layer
-7. Workflow Layer
-8. Business Layer
-9. Experiment Layer
-10. Dashboard Layer
+Brain Layer
+↓
+Registry Layer
+↓
+Memory Layer
+↓
+Agent Layer
+↓
+Skill Layer
+↓
+Tool Layer
+↓
+Workflow Layer
+↓
+Business Layer
 
-## Current phase
+## Regola principale
 
-Phase 0: Architecture and Core System Design.
+Nessun agente può lavorare senza:
+
+- essere registrato;
+- avere almeno una skill;
+- usare solo tool registrati;
+- produrre output strutturati.
